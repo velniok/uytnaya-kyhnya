@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уютная кухня</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-wrapper">
+            <a href="/" class="header__logo">
+                <img src="./images/logo.svg" alt="Логотип" class="header__logo-img">
+                <h1 class="header__logo-text">Уютная<span class="header__logo-text--accent">кухня</span></h1>
+            </a>
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Меню</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#booking" class="header__nav-link">К бронированию</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero-wrapper">
+                <img src="./images/hero.jpg" alt="Уютный интерьер кафе с деревянными столами и тёплым освещением" class="hero__img">
+                <h2 class="hero__title">Домашняя кухня в центре города</h2>
+                <p class="hero__desc">Бронируйте стол онлайн — мы подготовим всё к вашему приходу.</p>
+                <a class="hero__link" href="#booking">Забронировать стол</a>
+            </div>
+        </section>
+        <!-- IntoLine -->
+        <div class="container">
+            <p class="intro-line">Нравится атмосфера? <a href="#booking" class="intro-line__link">перейти к форме бронирования</a></p>
+        </div>
+        <!-- Slider -->
+        <section class="slider">
+            <div class="container slider-wrapper">
+                <button class="slider__btn slider__btn--prev slider__btn--disabled">‹</button>
+                <div class="slider-viewport">
+                    <ul class="slider__list">
+                        <li class="slider__item">
+                            <img src="./images/slide-1.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-2.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-3.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-4.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-5.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-6.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-7.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-8.png" alt="" class="slider__img">
+                        </li>
+                        <li class="slider__item">
+                            <img src="./images/slide-9.png" alt="" class="slider__img">
+                        </li>
+                    </ul>
+                </div>
+                <button class="slider__btn slider__btn--next">›</button>
+                <div class="slider__dots">
+                    <button class="slider__dot slider__dot--active"></button>
+                    <button class="slider__dot"></button>
+                    <button class="slider__dot"></button>
+                    <button class="slider__dot"></button>
+                    <button class="slider__dot"></button>
+                    <button class="slider__dot"></button>
+                    <button class="slider__dot"></button>
+                    <button class="slider__dot"></button>
+                    <button class="slider__dot"></button>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ -->
+        <section class="faq">
+            <div class="container faq-wrapper">
+                <h3 class="faq__title">Частые вопросы</h3>
+                <ul class="faq__list">
+                    <li class="faq__list-item">
+                        <h4 class="faq__list-title">Часы работы <button class="faq__list-btn">+</button></h4>
+                        <div class="faq__list-answer">
+                            <p class="faq__list-desc">Пн–Чт 10:00–22:00 · Пт–Сб 10:00–23:00 · Вс 11:00–21:00</p>
+                        </div>
+                    </li>
+                    <li class="faq__list-item">
+                        <h4 class="faq__list-title">Как добраться <button class="faq__list-btn">+</button></h4>
+                        <div class="faq__list-answer">
+                            <p class="faq__list-desc">м. Тверская, 5 минут пешком. Вход со двора, домофон 42.</p>
+                        </div>
+                    </li>
+                    <li class="faq__list-item">
+                        <h4 class="faq__list-title">Детям и особые пожелания <button class="faq__list-btn">+</button></h4>
+                        <div class="faq__list-answer">
+                            <p class="faq__list-desc">Детское меню и стульчики. Сообщите об аллергиях в форме бронирования.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- Booking -->
+        <section class="booking" id="booking">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <h3 class="booking__title">Бронирование стола</h3>
+                    <p class="booking__desc">Заполните поля — перезвоним для подтверждения.</p>
+                    <form class="booking__form">
+                        <p class="booking__form-item">
+                            <label for="firstName" class="booking__form-label">Имя</label>
+                            <input type="text" name="firstname" id="firstName" class="booking__form-input" required />
+                            <span class="booking__form-error"></span>
+                        </p>
+                        <p class="booking__form-item">
+                            <label for="lastName" class="booking__form-label">Фамилия</label>
+                            <input type="text" name="lastname" id="lastName" class="booking__form-input" required />
+                            <span class="booking__form-error"></span>
+                        </p>
+                        <p class="booking__form-item">
+                            <label for="email" class="booking__form-label">Email</label>
+                            <input type="email" name="emaul" id="email" class="booking__form-input" required />
+                            <span class="booking__form-error"></span>
+                        </p>
+                        <p class="booking__form-item">
+                            <label for="phone" class="booking__form-label">Телефон</label>
+                            <input type="tel" name="phone" id="phone" class="booking__form-input" required />
+                            <span class="booking__form-error"></span>
+                        </p>
+                        <button type="button" class="booking__form-btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Popup -->
+    <div class="popup">
+        <div class="popup-background">
+            <div class="popup-container">
+                <h3 class="popup__title">Заявка отправлена</h3>
+                <p class="popup__desc">Спасибо! Мы свяжемся с Вами в ближайшее время для подтверждения брони.</p>
+                <button class="popup__btn">Закрыть</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
